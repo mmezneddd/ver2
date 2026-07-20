@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ==========================================================================
+       SEO METADATA & OPEN GRAPH AUTHORITY KEYS
+       ========================================================================== -->
+    <title>Med'Afrique | Cliniques de Pointe & Séjours Médicaux en Tunisie</title>
+    <meta name="description" content="Organisez votre séjour médical en Tunisie avec Med'Afrique. Accès exclusif aux meilleures cliniques privées accréditées à Tunis. Devis chirurgical sur-mesure sous 24h.">
+    <meta name="keywords" content="clinique tunisie, séjour médical tunisie, évacuation sanitaire tunisie, chirurgie esthétique tunis, hôpital privé tunis, tourisme médical tunisie">
+    <link rel="canonical" href="https://medafrique.net/">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Med'Afrique | Cliniques & Séjours Médicaux en Tunisie">
+    <meta property="og:description" content="Profitez de soins de haute qualité jusqu'à 70% moins chers qu'en Europe au sein des hôpitaux privés certifiés de Tunis.">
+    <meta property="og:url" content="https://medafrique.net/">
+    
+    <!-- Google Fonts Inter & FontAwesome for icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <!-- ==========================================================================
+       STRUCTURED DATA (SCHEMA MARKUP FOR GOOGLE RICH SNIPPETS)
+       ========================================================================== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalWebPage",
+      "name": "Med'Afrique - Tourisme Médical et Cliniques en Tunisie",
+      "description": "Prise en charge complète pour patients internationaux désirant se faire opérer dans les meilleures cliniques privées tunisiennes.",
+      "url": "https://medafrique.net/",
+      "mainEntity": {
+        "@type": "MedicalOrganization",
+        "name": "Med'Afrique",
+        "medicalSpecialty": [
+          "CosmeticSurgery",
+          "Orthopedic",
+          "Dentistry",
+          "Gynecologic"
+        ]
+      }
+    }
+    </script>
+
+    <!-- ==========================================================================
+       TUNED UI/UX, MODERN ANIMATIONS, AND PERFORMANCE STYLING
+       ========================================================================== -->
+    <style>
+        :root {
+            --blue-primary: #084BAB;
+            --blue-dark: #0d1b4b;
+            --blue-accent: #1a3fa4;
+            --blue-light: #e1eeff;
+            --blue-soft: #f4f8fd;
+            --orange-primary: #F57600;
+            --action-primary: #FFBD00;
+            --font-primary: #2C3D4E;
+            --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: var(--font-primary);
+            background-color: #ffffff;
+            overflow-x: hidden;
+            padding-top: 85px;
+        }
+
+        /* Smooth reveal animations */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: revealUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes revealUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 1. NAVBAR UI/UX */
+        .navbar {
+            border-bottom: 1px solid #eef2f6;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            transition: var(--transition-smooth);
+        }
+        .navbar-brand img {
+            height: 42px;
+            transition: var(--transition-smooth);
+        }
+        .nav-link {
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 6px 14px !important;
+            color: var(--font-primary);
+            transition: var(--transition-smooth);
+        }
+        .nav-link:hover, .nav-link.active {
+            color: var(--blue-primary) !important;
+            background-color: var(--blue-light);
+        }
+        .nav-cta {
+            background: linear-gradient(135deg, var(--action-primary), #ffa200);
+            color: #000000 !important;
+            font-weight: 700;
+            border-radius: 25px;
+            padding: 10px 22px !important;
+            box-shadow: 0 4px 15px rgba(255, 189, 0, 0.3);
+            transition: var(--transition-smooth);
+        }
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 189, 0, 0.45);
+        }
+
+        /* 2. HERO INTERACTION ZONE */
+        .hero {
+            min-height: calc(85vh - 85px);
+            padding: 40px 0;
+        }
+        h1 {
+            font-size: clamp(32px, 4.5vw, 56px);
+            font-weight: 800;
+            line-height: 1.15;
+            color: var(--blue-dark);
+            letter-spacing: -0.02em;
+            text-shadow: 1px 4px 4px rgba(100, 100, 100, 0.4);
+}
+        
+        #st { color: var(--blue-primary); }
+        .hero .text-black-50 {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        .vp {
+            background: var(--blue-primary);
+            color: #ffffff;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition-smooth);
+        }
+        .vp:hover {
+            background-color: var(--blue-accent);
+            transform: translateY(-2px);
+            color: #ffffff;
+        }
+        .devis {
+            border: 2px solid var(--blue-primary);
+            color: var(--blue-primary);
+            padding: 11px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition-smooth);
+        }
+        .devis:hover {
+            background-color: var(--blue-primary);
+            color: #ffffff !important;
+            transform: translateY(-2px);
+        }
+        .hero-img-wrapper {
+            position: relative;
+        }
+        .hero-img-wrapper::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 24px;
+            box-shadow: 0 30px 60px rgba(8, 75, 171, 0.15);
+            z-index: -1;
+        }
+
+        /* 3. ACCREDITATION LOGO BANNER */
+        .accreditations-banner {
+            background-color: var(--blue-soft);
+            border-top: 1px solid #e2e8f0;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 25px 0;
+        }
+        .accreditation-item {
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #64748b;
+        }
+
+        /* 4. DYNAMIC INTERACTIVE CALCULATOR ENGINE */
+        .calc-box {
+            background: #ffffff;
+            border-radius: 24px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 15px 45px rgba(13, 27, 75, 0.05);
+            overflow: hidden;
+        }
+        .calc-form-side {
+            padding: 40px;
+        }
+        .calc-display-side {
+            background: var(--blue-dark);
+            color: #ffffff;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+        .calc-display-side::before {
+            content: '';
+            position: absolute;
+            bottom: 0; right: 0; width: 200px; height: 200px;
+            background: rgba(8, 75, 171, 0.15);
+            border-radius: 50%;
+            transform: translate(30%, 30%);
+        }
+        .form-label-custom {
+            font-weight: 600;
+            color: var(--blue-dark);
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+        .form-select-custom {
+            border: 2px solid #e2e8f0;
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-weight: 500;
+            color: var(--font-primary);
+            transition: var(--transition-smooth);
+        }
+        .form-select-custom:focus {
+            border-color: var(--blue-primary);
+            box-shadow: none;
+            outline: none;
+        }
+        .cost-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .cost-label {
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+        .cost-value {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+        .cost-value.tunisia {
+            color: var(--action-primary);
+        }
+        .savings-highlight {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 14px;
+            padding: 20px;
+            margin-top: 10px;
+            border: 1px dashed rgba(255, 255, 255, 0.2);
+            z-index: 1;
+        }
+        .savings-amount {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.1;
+        }
+        .savings-pct {
+            color: #4ade80;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+
+        /* 5. METRIC / FACT CARDS */
+        .feature-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            transition: var(--transition-smooth);
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(13, 27, 75, 0.06);
+            border-color: var(--blue-light);
+        }
+        .icon-wrapper {
+            background-color: var(--blue-soft);
+            width: 64px;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            margin: 0 auto;
+        }
+
+        /* 6. DYNAMIC SECTIONS LAYOUTS */
+        .section-eyebrow {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--blue-accent);
+            margin-bottom: 8px;
+        }
+        .section-title {
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            font-weight: 800;
+            color: var(--blue-dark);
+        }
+        .section-title span { color: var(--blue-primary); }
+        .section-divider {
+            width: 55px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--blue-primary), #4a90d9);
+            border-radius: 99px;
+        }
+
+        /* 7. CLINIC & SPECIALTY CARD ARCHITECTURES */
+        .clinic-card {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            aspect-ratio: 4 / 3;
+            box-shadow: 0 10px 30px rgba(13, 27, 75, 0.05);
+            background-color: #000000;
+            border: none;
+            transition: var(--transition-smooth);
+        }
+        .clinic-card:hover {
+            transform: translateY(-8px) scale(1.01);
+            box-shadow: 0 20px 40px rgba(13, 27, 75, 0.12);
+        }
+        .clinic-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.8);
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), filter 0.6s ease;
+        }
+        .clinic-card:hover img {
+            transform: scale(1.06);
+            filter: brightness(0.6);
+        }
+        .clinic-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, transparent 35%, rgba(0, 0, 0, 0.9));
+            z-index: 1;
+        }
+        .clinic-card-body {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 24px;
+            z-index: 2;
+            color: #ffffff;
+        }
+        .badge-tag {
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #7ec8f8;
+            background: rgba(126, 200, 248, 0.15);
+            padding: 4px 10px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+        .clinic-card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin: 8px 0 14px;
+        }
+        .btn-card {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 6px 16px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            display: inline-block;
+            transition: var(--transition-smooth);
+        }
+        .btn-card:hover {
+            background: #ffffff;
+            color: var(--blue-dark);
+            border-color: #ffffff;
+        }
+        .btn-see-all {
+            display: inline-block;
+            padding: 12px 32px;
+            border: 2px solid var(--blue-primary);
+            border-radius: 999px;
+            color: var(--blue-primary);
+            font-weight: 700;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+        .btn-see-all:hover {
+            background: var(--blue-primary);
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        /* 8. STEP PROCESS PLATFORM */
+        .step-card {
+            background: #ffffff;
+            padding: 40px 30px;
+            border-radius: 20px;
+            border: 1px solid #e2e8f0;
+            position: relative;
+            transition: var(--transition-smooth);
+        }
+        .step-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--blue-light);
+            box-shadow: 0 15px 35px rgba(8, 75, 171, 0.05);
+        }
+        .step-card .icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: var(--blue-primary);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .step-number {
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: #94a3b8;
+            letter-spacing: 0.05em;
+        }
+
+        /* 9. SEO FAQ ACCORDIONS */
+        .accordion-item {
+            border: 1px solid #e2e8f0 !important;
+            border-radius: 12px !important;
+            overflow: hidden;
+            background: #ffffff;
+        }
+        .accordion-button {
+            font-weight: 600;
+            color: var(--blue-dark);
+            padding: 20px;
+        }
+        .accordion-button:not(.collapsed) {
+            background-color: var(--blue-soft);
+            color: var(--blue-primary);
+        }
+
+        /* 10. TRANSITIONAL CTAS & FOOTER SETUP */
+        .last-cta {
+            background: #ffffff;
+            border: 2px solid var(--blue-primary);
+            border-radius: 24px;
+            position: relative;
+            overflow: hidden;
+        }
+        .last-cta::before {
+            content: '';
+            position: absolute;
+            top: 0; right: 0; width: 150px; height: 150px;
+            background: var(--blue-soft);
+            border-radius: 50%;
+            transform: translate(50%, -50%);
+            z-index: 0;
+        }
+        .last-cta-btn {
+            background: linear-gradient(135deg, var(--action-primary), #ffa200);
+            color: #000000;
+            font-weight: 700;
+            padding: 14px 36px;
+            border-radius: 30px;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 5px 20px rgba(255, 189, 0, 0.35);
+            transition: var(--transition-smooth);
+        }
+        .last-cta-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 189, 0, 0.5);
+            color: #000000;
+        }
+        footer {
+            background-color: var(--blue-dark);
+        }
+        footer a {
+            transition: var(--transition-smooth);
+        }
+        footer a:hover {
+            color: var(--action-primary) !important;
+        }
+
+        /* 11. CLEAN CONTEXT RESPONSIVE BREAKS */
+        @media (max-width: 991px) {
+            body { padding-top: 75px; }
+            .hero { text-align: center; padding: 20px 0 40px; }
+            .hero-img { margin-top: 30px; max-height: 380px; }
+            .calc-display-side { border-top: 1px solid rgba(255,255,255,0.1); }
+        }
+        @media (max-width: 768px) {
+            .nav-cta { margin-top: 15px; width: 100%; text-align: center; }
+            .vp, .devis { width: 100%; text-align: center; margin-bottom: 12px; }
+            .section-divider { margin-left: auto; margin-right: auto; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVIGATION BAR -->
+<header>
+<nav class="navbar navbar-expand-lg fixed-top py-3" aria-label="Navigation principale">
+    <div class="container">
+        <a class="navbar-brand" href="/">
+            <img src="img/medafrique.svg" alt="MedAfrique - Organisation de séjours médicaux en Tunisie">
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Ouvrir le menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2 text-center">
+                <li class="nav-item"><a class="nav-link active" href="#">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="#estimateur">Calculateur Économies</a></li>
+                <li class="nav-item"><a class="nav-link" href="#cliniques">Cliniques Partenaires</a></li>
+                <li class="nav-item"><a class="nav-link" href="#specialites">Nos Spécialités</a></li>
+                <li class="nav-item"><a class="nav-link" href="#journey">Votre Parcours</a></li>
+                <li class="nav-item"><a class="nav-link" href="#faq">Questions Fréquentes</a></li>
+            </ul>
+            <div class="text-center">
+                <a href="#devis-form" class="btn nav-cta">Devis Gratuit</a>
+            </div>
+        </div>
+    </div>
+</nav>
+</header>
+
+<main>
+<!-- HERO CONTAINER -->
+<section class="hero d-flex align-items-center reveal-up">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6 text-lg-start">
+                <h1>
+                    Sélection des Meilleures<br>
+                    <span id="cpsf">Cliniques Privées pour se faire</span><br>
+                    <span id="st">Soigner en Tunisie</span>
+                </h1>
+                <p class="text-black-50 mt-4">
+                    Accédez à des <strong>infrastructures hospitalières certifiées</strong> aux normes de sécurité internationales. Comparez les chirurgiens tunisiens de premier plan et profitez d'un pack complet tout compris, jusqu'à 70% moins cher qu'en Europe.
+                </p>
+                <div class="mt-4 pt-2 d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                    <a class="vp" href="#estimateur">Simuler mes Économies</a>
+                    <a class="devis" href="#devis-form">Obtenir mon Devis</a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <div class="hero-img-wrapper">
+                    <img src="img/surgery-Bq6kbp9l.jpg" alt="Bloc opératoire stérile et équipements technologiques de pointe en Tunisie" class="img-fluid rounded-4 hero-img">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TRUST & MEDICAL ACCREDITATIONS BANNER -->
+<section class="accreditations-banner text-center">
+    <div class="container">
+        <div class="row g-4 align-items-center justify-content-center">
+            <div class="col-6 col-md-3 accreditation-item">Ministère de la Santé Agréé</div>
+            <div class="col-6 col-md-3 accreditation-item">Inscrits au CNOM Tunisie</div>
+            <div class="col-6 col-md-3 accreditation-item">Normes Sanitaires Européennes</div>
+            <div class="col-6 col-md-3 accreditation-item">Suivi Post-Opératoire Garanti</div>
+        </div>
+    </div>
+</section>
+
+<!-- INTERACTIVE SIDE-BY-SIDE SAVINGS CALCULATOR SECTION -->
+<section id="estimateur" class="py-5 my-4">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="section-eyebrow d-block">Comparatif de Prix Transparent</span>
+            <h2 class="section-title">Estimez vos Économies en Tunisie</h2>
+            <div class="section-divider mx-auto mt-3"></div>
+            <p class="text-muted mt-2">Sélectionnez votre pays d'origine et la procédure médicale souhaitée pour calculer instantanément votre budget.</p>
+        </div>
+
+        <div class="calc-box row g-0 max-width-1000 mx-auto">
+            <!-- Inputs Form Side -->
+            <div class="col-lg-7 calc-form-side">
+                <div class="mb-4">
+                    <label for="countrySelect" class="form-label-custom">Votre Pays de Résidence</label>
+                    <select id="countrySelect" class="form-select form-select-custom w-100">
+                        <option value="France" selected>France</option>
+                        <option value="Belgique">Belgique</option>
+                        <option value="Suisse">Suisse</option>
+                        <option value="Afrique">Afrique Subsaharienne (Évacuation)</option>
+                    </select>
+                </div>
+                <div class="mb-2">
+                    <label for="procedureSelect" class="form-label-custom">Intervention Chirurgicale</label>
+                    <select id="procedureSelect" class="form-select form-select-custom w-100">
+                        <option value="Esthétique" selected>Chirurgie Esthétique (Mammaire/Liposuccion)</option>
+                        <option value="Orthopédie">Chirurgie Orthopédique (Prothèse Hanche/Genou)</option>
+                        <option value="Dentaire">Soins Dentaires Rénovation Complète</option>
+                    </select>
+                </div>
+            </div>
+            
+            <!-- Result Display Side -->
+            <div class="col-lg-5 calc-display-side">
+                <div class="cost-row">
+                    <span class="cost-label">Prix Moyen Chez Vous</span>
+                    <span id="localCostDisplay" class="cost-value">6 500 €</span>
+                </div>
+                <div class="cost-row">
+                    <span class="cost-label">Formule Pack Med'Afrique</span>
+                    <span id="tunisiaCostDisplay" class="cost-value tunisia">2 200 €</span>
+                </div>
+                <div class="savings-highlight">
+                    <span class="cost-label d-block mb-1 text-white-50">Économie Estimée Globale</span>
+                    <div id="savingsAmountDisplay" class="savings-amount">4 300 €</div>
+                    <div id="savingsPctDisplay" class="savings-pct mt-1">Économisez environ 66%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- REASSURANCE FACTS -->
+<section class="facts py-5 bg-light">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="feature-card h-100 p-4">
+          <div class="icon-wrapper mb-3">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#084BAB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4.5 6.5C4.5 4.01 6.51 2 9 2s4.5 2.01 4.5 4.5V11A4.5 4.5 0 0 1 9 15.5"/>
+              <path d="M9 15.5A5.5 5.5 0 0 0 14.5 21h0A5.5 5.5 0 0 0 20 15.5V12"/>
+              <circle cx="20" cy="11.5" r="1.5" fill="#084BAB"/>
+            </svg>
+          </div>
+          <h4 class="h6 fw-bold mb-2">Chirurgiens de l'Ordre</h4>
+          <p class="mb-0 small text-muted">Opérations réalisées exclusivement par des praticiens inscrits au Conseil National de l'Ordre.</p>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="feature-card h-100 p-4">
+          <div class="icon-wrapper mb-3">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#084BAB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <ellipse cx="12" cy="5.5" rx="7" ry="2.5"/>
+              <path d="M5 5.5v3c0 1.38 3.13 2.5 7 2.5s7-1.12 7-2.5v-3"/>
+              <path d="M5 8.5v3c0 1.38 3.13 2.5 7 2.5s7-1.12 7-2.5v-3"/>
+              <path d="M5 11.5v3c0 1.38 3.13 2.5 7 2.5s7-1.12 7-2.5v-3"/>
+            </svg>
+          </div>
+          <h4 class="h6 fw-bold mb-2">Zéro Frais Cachés</h4>
+          <p class="mb-0 small text-muted">Les prix annoncés sur nos devis contractuels restent fixes et transparents du début à la fin.</p>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="feature-card h-100 p-4">
+          <div class="icon-wrapper mb-3">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#084BAB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="2" width="16" height="20" rx="2"/>
+              <circle cx="12" cy="10" r="3"/>
+              <path d="M8 17h8"/>
+              <path d="M8 14h3"/>
+            </svg>
+          </div>
+          <h4 class="h6 fw-bold mb-2">Conciergerie Médicale</h4>
+          <p class="mb-0 small text-muted">Nous gérons l'ensemble de la logistique : accueil personnalisé à l'aéroport, transferts et hôtel.</p>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="feature-card h-100 p-4">
+          <div class="icon-wrapper mb-3">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#084BAB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 17v-5h20v5"/>
+              <path d="M2 12V9a1 1 0 0 1 1-1h6l2 4"/>
+              <path d="M2 17h20"/>
+              <circle cx="18" cy="7" r="1.5"/>
+            </svg>
+          </div>
+          <h4 class="h6 fw-bold mb-2">Sécurité Clinique Stricte</h4>
+          <p class="mb-0 small text-muted">Infrastructures hospitalières haut de gamme soumises à des audits d'hygiène rigoureux.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN EXPLANATORY EDITORIAL -->
+<section class="soigner py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 text-center">
+        <img src="img/patient.webp" alt="Patient international en convalescence bénéficiant d'une assistance personnalisée" class="img-fluid rounded shadow-sm">
+      </div>
+      <div class="col-lg-6">
+        <h2 class="hs h3 fw-bold mb-3">Votre Prise en Charge Médicale Globale en Tunisie</h2>
+        <p class="mb-3 text-muted">
+          Vous prévoyez un voyage de soins ou devez organiser en urgence une <strong>évacuation sanitaire vers la Tunisie</strong> ? L'agence de facilitation <strong>Med'Afrique</strong> orchestre l'ensemble de votre parcours clinique au cœur des plus grands pôles d'excellence de Tunis.
+        </p>
+        <p class="text-muted">
+          Grâce à des partenariats conclus uniquement avec des cliniques disposant de plateaux techniques de dernière génération, nous mettons à votre service des protocoles d'intervention de niveau européen. Vous profitez d'une convalescence encadrée dans des conditions optimales, avec l'assurance d'un accompagnement médical de proximité.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REPUTED CLINICS GRID -->
+<section id="cliniques" class="cliniques-section py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+        <span class="section-eyebrow d-block">Réseau Hospitalier Agréé</span>
+        <h2 class="section-title">Les Cliniques Privées Partenaires à Tunis</h2>
+        <div class="section-divider mx-auto mt-3"></div>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Clinic 1 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="clinic-card card">
+          <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600&q=80" alt="Infrastructures chirurgicales de pointe à la Clinique El Ennasr">
+          <div class="clinic-card-body">
+            <span class="badge-tag">Tunis, Ennasr</span>
+            <h3>Clinique El Ennasr</h3>
+            <a href="#" class="btn-card">Fiche Technique</a>
+          </div>
+        </div>
+      </div>
+      <!-- Clinic 2 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="clinic-card card">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80" alt="Salles de réanimation et blocs modernes de la Clinique Manar">
+          <div class="clinic-card-body">
+            <span class="badge-tag">Tunis, El Manar</span>
+            <h3>Clinique Manar</h3>
+            <a href="#" class="btn-card">Fiche Technique</a>
+          </div>
+        </div>
+      </div>
+      <!-- Clinic 3 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="clinic-card card">
+          <img src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?w=600&q=80" alt="Chambres VIP et accueil des patients internationaux à la Clinique Myron">
+          <div class="clinic-card-body">
+            <span class="badge-tag">Les Berges du Lac</span>
+            <h3>Clinique Myron</h3>
+            <a href="#" class="btn-card">Fiche Technique</a>
+          </div>
+        </div>
+      </div>
+      <!-- Clinic 4 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="clinic-card card">
+          <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&q=80" alt="Pôle pluridisciplinaire et urgences de la Clinique Méditerranéenne">
+          <div class="clinic-card-body">
+            <span class="badge-tag">Tunis Centre</span>
+            <h3>Clinique Méditerranéenne</h3>
+            <a href="#" class="btn-card">Fiche Technique</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="#" class="btn-see-all">Voir tout le Réseau Clinique</a>
+    </div>
+  </div>
+</section>
+
+<!-- FIXED & REAL MEDICAL SPECIALTIES GRID -->
+<section id="specialites" class="cliniques-section py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+        <span class="section-eyebrow d-block">Pôles d'Excellence Chirurgicaux</span>
+        <h2 class="section-title">Nos Spécialités Médico-Chirurgicales</h2>
+        <div class="section-divider mx-auto mt-3"></div>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Specialty 1 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+        <div class="clinic-card card">
+          <img src="img/chirurgie-esthetique-Tunisie.jpg" alt="Opérations de chirurgie plastique, reconstructrice et esthétique en Tunisie">
+          <div class="clinic-card-body">
+            <span class="badge-tag">Chirurgie Plastique</span>
+            <h3>Chirurgie Esthétique</h3>
+            <a href="#" class="btn-card">Tarifs & Forfaits</a>
+          </div>
+        </div>
+      </div>
+      <!-- Specialty 2 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+        <div class="clinic-card card">
+          <img src="img/shutterstock_777375721-Large.webp" alt="Traitements orthopédiques et arthroplastie complète de la hanche ou du genou">
+          <div class="clinic-card-body">
+            <span class="badge-tag">Arthroplastie & Rachis</span>
+            <h3>Chirurgie Orthopédique</h3>
+            <a href="#" class="btn-card">Tarifs & Forfaits</a>
+          </div>
+        </div>
+      </div>
+      <!-- Specialty 3 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+        <div class="clinic-card card">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&q=80" alt="Soins d'implantologie dentaire avancée et esthétique du sourire">
+          <div class="clinic-card-body">
+            <span class="badge-tag">Implantologie & Esthétique</span>
+            <h3>Soins Dentaires & Implants</h3>
+            <a href="#" class="btn-card">Tarifs & Forfaits</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS (LONG-TAIL SEO GEOTARGETING DATA) -->
+<section class="testimonials py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="subtitle text-uppercase">Retours d'Expérience</span>
+            <h2 class="fw-bold">Ils nous ont fait confiance</h2>
+        </div>
+
+        <div class="cards row g-4 justify-content-center">
+            <!-- Testimonial 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card p-4 h-100 border-0 shadow-sm">
+                    <div class="stars mb-2" aria-hidden="true">★★★★★</div>
+                    <span class="tag align-self-start mb-3">Prothèse de Genou</span>
+                    <p class="text-muted small">
+                        "Je suis venue avec ma sœur pour une chirurgie orthopédique (Prothèse de genou). Rester à l'hôtel pendant 3 semaines ne nous disait rien, Med'Afrique nous a trouvé un appartement meublé très propre à Ennasr pour profiter un peu de la Tunisie. Le kinésithérapeute passait chaque après-midi au salon pour ma rééducation."
+                    </p>
+                    <div class="author mt-auto pt-3">
+                        <div class="avatar">A</div>
+                        <div>
+                            <h4 class="mb-0">Mme Aminata D.</h4>
+                            <span class="small">Douala - Cameroun</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Testimonial 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card p-4 h-100 border-0 shadow-sm">
+                    <div class="stars mb-2" aria-hidden="true">★★★★★</div>
+                    <span class="tag align-self-start mb-3">Gynécologie</span>
+                    <p class="text-muted small">
+                        "Je suis venue seule pour une intervention gynécologique et j'avais peur de me retrouver isolée à l'hôtel juste après l'opération. L'équipe Med'Afrique a immédiatement arrangé une prolongation d'hospitalisation de 5 jours. Être entourée par les infirmières 24h/24 m'a beaucoup rassurée."
+                    </p>
+                    <div class="author mt-auto pt-3">
+                        <div class="avatar">A</div>
+                        <div>
+                            <h4 class="mb-0">Mme Aminata D.</h4>
+                            <span class="small">Saint-Louis - Sénégal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Testimonial 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card p-4 h-100 border-0 shadow-sm">
+                    <div class="stars mb-2" aria-hidden="true">★★★★★</div>
+                    <span class="tag align-self-start mb-3">Ophtalmologie</span>
+                    <p class="text-muted small">
+                        "Pour mes soins des yeux, je voulais éviter l'ambiance hôpital classique. J'ai choisi un hôtel dans le quartier de la clinique El Manar. L'infirmier dépêché par l'agence passait dans ma chambre tous les matins pour les pansements et contrôles médicaux."
+                    </p>
+                    <div class="author mt-auto pt-3">
+                        <div class="avatar">G</div>
+                        <div>
+                            <h4 class="mb-0">M. George K.</h4>
+                            <span class="small">Abidjan - Côte d'Ivoire</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STEP-BY-STEP MEDICAL FLOW PATHWAY -->
+<section id="journey" class="journey py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+        <span class="section-tag">ORGANISATION SIMPLIFIÉE</span>
+        <h2 class="fw-bold">Votre Parcours Médical en 4 Étapes</h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-3">
+        <div class="step-card h-100">
+          <div class="icon">1</div>
+          <span class="step-number d-block mb-2">ÉTAPE 01</span>
+          <h3 class="h5 fw-bold">Dossier en Ligne</h3>
+          <p class="small text-muted">Soumettez de façon sécurisée vos examens, comptes-rendus ou photos médicales.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="step-card h-100">
+          <div class="icon">2</div>
+          <span class="step-number d-block mb-2">ÉTAPE 02</span>
+          <h3 class="h5 fw-bold">Avis du Spécialiste</h3>
+          <p class="small text-muted">Un chirurgien expert analyse vos pièces et valide le protocole chirurgical sous 48h.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="step-card h-100">
+          <div class="icon">3</div>
+          <span class="step-number d-block mb-2">ÉTAPE 03</span>
+          <h3 class="h5 fw-bold">Plan de Voyage</h3>
+          <p class="small text-muted">Coordination complète des billets d'avion, de l'admission en clinique et de l'hôtel.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="step-card h-100">
+          <div class="icon">4</div>
+          <span class="step-number d-block mb-2">ÉTAPE 04</span>
+          <h3 class="h5 fw-bold">Suivi Convalescence</h3>
+          <p class="small text-muted">Soins médicaux continus pendant votre séjour et suivi à distance à votre retour.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPREHENSIVE LOCAL SEO FAQ SECTION -->
+<section id="faq" class="faq-section py-5 bg-white">
+  <div class="container" style="max-width: 850px;">
+    <div class="text-center mb-5">
+        <span class="section-tag">QUESTIONS / RÉPONSES</span>
+        <h2 class="h3 fw-bold">Foire aux Questions du Séjour Médical</h2>
+        <div class="section-divider mx-auto mt-3"></div>
+    </div>
+    
+    <div class="accordion shadow-sm" id="seoFaq">
+      <div class="accordion-item">
+        <h3 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqItem1">
+            Quels sont les documents indispensables pour obtenir une tarification ferme ?
+          </button>
+        </h3>
+        <div id="faqItem1" class="accordion-collapse collapse" data-bs-parent="#seoFaq">
+          <div class="accordion-body text-muted small">
+            Pour que nos équipes chirurgicales partenaires établissent un devis contractuel définitif, vous devez nous fournir vos bilans biologiques récents, imageries médicales pertinentes (radiographies, IRM, scanners) ou photos nettes dans le cas d'une procédure de chirurgie plastique.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqItem2">
+            Comment s'organise l'accueil et la prise en charge à mon arrival à l'aéroport de Tunis ?
+          </button>
+        </h3>
+        <div id="faqItem2" class="accordion-collapse collapse" data-bs-parent="#seoFaq">
+          <div class="accordion-body text-muted small">
+            Dès le passage de la douane à l'aéroport international de Tunis-Carthage, un chauffeur privé de Med'Afrique vous attend avec une pancarte à votre nom. Il assure votre transfert sécurisé direct vers la clinique d'admission ou votre hôtel de convalescence selon votre calendrier de soins.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqItem3">
+            Quelles garanties offrez-vous concernant l'hygiène des cliniques tunisiennes ?
+          </button>
+        </h3>
+        <div id="faqItem3" class="accordion-collapse collapse" data-bs-parent="#seoFaq">
+          <div class="accordion-body text-muted small">
+            Toutes nos structures d'hospitalisation partenaires répondent scrupuleusement aux cahiers des charges rigoureux imposés par le Ministère de la Santé de Tunisie et sont certifiées ISO ou accréditées internationalement. Les taux d'infections nosocomiales y font l'objet de contrôles drastiques continus.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONVERSION OPTIMIZED FINAL CTA BLOCK -->
+<section id="devis-form" class="py-5 bg-light">
+  <div class="container text-center">
+    <div class="last-cta p-5 bg-white max-width-800 mx-auto shadow-sm">
+      <h3 class="h4 fw-bold">Prêt à confier votre parcours de santé aux meilleurs spécialistes ?</h3>
+      <p class="mt-3 text-muted small">
+        Vos examens ou comptes-rendus en main sont suffisants pour lancer l'analyse de votre situation clinique.
+      </p>
+      <p class="text-muted small">
+        Nos équipes médicales partenaires étudient confidentiellement votre demande afin de formaliser votre devis sur-mesure sous 24h.
+      </p>
+      <a href="#" class="last-cta-btn mt-3 text-uppercase">Recevoir Mon Plan de Traitement</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- HIGH INTEGRITY SEMANTIC FOOTER -->
+<footer class="py-5 text-white">
+  <div class="container text-center">
+    <div class="footer d-flex flex-wrap justify-content-center gap-4">
+        <a href="#" class="text-white text-decoration-none small">À propos de Med'Afrique</a>
+        <a href="#" class="text-white text-decoration-none small">Mentions Légales</a>
+        <a href="#" class="text-white text-decoration-none small">Politique de Confidentialité</a>
+        <a href="#" class="text-white text-decoration-none small">Contact Urgence</a>
+    </div>
+    <hr class="my-4 border-secondary opacity-25">
+    <p class="small text-muted mb-0">&copy; 2026 Med'Afrique. Tous droits réservés. Agence d'assistance et de logistique médicale agréée en Tunisie.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- ==========================================================================
+   DYNAMIC MATRIX PRICING ENGINE (JAVASCRIPT)
+   ========================================================================== -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    // Pricing configuration matrices
+    const costMatrix = {
+        France: { Esthétique: 6500, Orthopédie: 9500, Dentaire: 4800 },
+        Belgique: { Esthétique: 6800, Orthopédie: 9800, Dentaire: 5200 },
+        Suisse: { Esthétique: 8500, Orthopédie: 12000, Dentaire: 6500 },
+        Afrique: { Esthétique: 5500, Orthopédie: 8000, Dentaire: 4200 }
+    };
+
+    const tunisiaMatrix = {
+        Esthétique: 2200,
+        Orthopédie: 3800,
+        Dentaire: 1600
+    };
+
+    const countrySelect = document.getElementById('countrySelect');
+    const procedureSelect = document.getElementById('procedureSelect');
+    const localCostDisplay = document.getElementById('localCostDisplay');
+    const tunisiaCostDisplay = document.getElementById('tunisiaCostDisplay');
+    const savingsAmountDisplay = document.getElementById('savingsAmountDisplay');
+    const savingsPctDisplay = document.getElementById('savingsPctDisplay');
+
+    function formatPrice(num) {
+        return new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(num);
+    }
+
+    function calculateCosts() {
+        const country = countrySelect.value;
+        const procedure = procedureSelect.value;
+
+        const localCost = costMatrix[country][procedure];
+        const tunisiaCost = tunisiaMatrix[procedure];
+        const savingsAmount = localCost - tunisiaCost;
+        const savingsPct = Math.round((savingsAmount / localCost) * 100);
+
+        // Render values dynamically to screen mapping setup
+        localCostDisplay.textContent = formatPrice(localCost);
+        tunisiaCostDisplay.textContent = formatPrice(tunisiaCost);
+        savingsAmountDisplay.textContent = formatPrice(savingsAmount);
+        savingsPctDisplay.textContent = `Économisez environ ${savingsPct}% en Tunisie`;
+    }
+
+    // Bind event hooks to form selects
+    countrySelect.addEventListener('change', calculateCosts);
+    procedureSelect.addEventListener('change', calculateCosts);
+});
+</script>
+</body>
+</html>
